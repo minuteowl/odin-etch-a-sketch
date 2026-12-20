@@ -28,7 +28,7 @@ Etch A Sketch project for The Odin Project
 - There are multiple ways to change the color of the divs, including:
     - Adding a new class to the div.
     - Changing the div’s background color using JavaScript.
-3. Add a button on the top of the screen that will send the user a popup asking 
+3. [x] Add a button on the top of the screen that will send the user a popup asking 
    for the number of squares per side for the new grid. Once entered, the 
    existing grid should be removed, and a new grid should be generated in the 
    same total space as before (e.g., 960px wide) so that you’ve got a new 

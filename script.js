@@ -31,9 +31,10 @@ btn.addEventListener('click', () => {
 
 })
 
-
+//changed mouseenter to mouseover to allow bubbling
 document.addEventListener('mouseover', e => {
-    if (e.target.matches(".col")){
-        target.classList.add("colorize")
+    let target = e.target;
+    if (target.matches(".col")){
+        target.classList.add("colorize");
     }
 })
