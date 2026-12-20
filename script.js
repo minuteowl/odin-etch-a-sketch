@@ -1,4 +1,4 @@
-const container = document.querySelector(".container");
+const container = document.querySelector("#container");
 
 generateGrid(16);
 
@@ -32,15 +32,8 @@ btn.addEventListener('click', () => {
 })
 
 
-// build a column of all of the boxes (by class .col)
-const boxes = document.querySelectorAll(".col");
-// we use the .forEach method to iterate through each box
-boxes.forEach((box) => {
-// and for each one we add a 'mouseEnter' listener
-box.addEventListener("mouseenter", () => {
-    box.classList.add("colorize");
-    //console.log(box);
-});
-});
-
-
+document.addEventListener('mouseover', e => {
+    if (e.target.matches(".col")){
+        target.classList.add("colorize")
+    }
+})
