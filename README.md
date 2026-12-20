@@ -1,11 +1,11 @@
 # odin-etch-a-sketch
 Etch A Sketch project for The Odin Project
 1. Create a webpage with a 16x16 grid of square divs.
-- [ ] Create the divs using JavaScript. Don’t try to create them by hand by 
+- [x] Create the divs using JavaScript. Don’t try to create them by hand by 
       copying and pasting them in your HTML file!
-- [x] It’s best to put your grid squares inside a “container” div. This div can 
+- [x] It’s best to put your grid squares inside a “container” div. This div can
       be written in your HTML file.
-- [ ] Use Flexbox to make the divs appear as a grid (versus just one on each 
+- [x] Use Flexbox to make the divs appear as a grid (versus just one on each 
     line). Despite the name, do not be tempted to research or use CSS Grid, as 
     it will be taught in a later lesson after the foundations path. This project
     is an opportunity specifically to practice Flexbox!
@@ -20,7 +20,7 @@ Etch A Sketch project for The Odin Project
     - Go willy-nilly and add console.log statements in your JavaScript to see if 
     it’s actually being loaded.
 
-2. Set up a “hover” effect so that the grid divs change color when your mouse 
+2. [x] Set up a “hover” effect so that the grid divs change color when your mouse 
    passes over them, leaving a (pixelated)   trail through your grid like a pen would.
 - Hint: “Hovering” is what happens when your mouse enters a div and ends when 
   your mouse leaves it. You can set up event listeners for either of those 
