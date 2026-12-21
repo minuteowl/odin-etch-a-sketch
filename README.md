@@ -45,9 +45,9 @@ Etch A Sketch project for The Odin Project
 Transform the behavior of a square when interacting with the mouse by 
 introducing a series of modifications.
 
-- [ ] Rather than squares being the same color throughout the grid, randomize the 
+- [x] Rather than squares being the same color throughout the grid, randomize the 
   squares’ RGB values with each interaction.
-- [ ] Additionally, implement a progressive darkening effect where each 
+- [x] Additionally, implement a progressive darkening effect where each 
   interaction darkens the square by 10%. The goal is to achieve a fully black 
   (or completely colored) square in only ten interactions.
 - Hint: The opacity CSS property is useful here. To learn how to use it, check 

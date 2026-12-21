@@ -36,7 +36,9 @@ document.addEventListener('mouseover', e => {
     let target = e.target;
     if (target.matches(".col")){
         if (target.getAttribute("style") == undefined){
-            target.style.backgroundColor = setRandomRGB(); 
+            target.style.background = setRandomRGB(); 
+        }else{
+            target.style.background = darkenColor(target.style.background);
         }
     }
 })
@@ -45,5 +47,12 @@ function setRandomRGB(){
     const randomR = Math.floor(Math.random()*256);
     const randomG = Math.floor(Math.random()*256);
     const randomB = Math.floor(Math.random()*256);
-    return `rgb(${randomR}, ${randomG}, ${randomB})`;
+    return `rgb(${randomR} ${randomG} ${randomB} / 10%)`;
+}
+
+function darkenColor(currentColor){
+    let breakoutArr = currentColor.split(",");
+    let transformOpacity = parseFloat(breakoutArr.pop())+0.1;
+    breakoutArr.push(" "+transformOpacity+")")
+    return breakoutArr.join(",");
 }
