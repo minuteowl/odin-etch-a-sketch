@@ -35,6 +35,15 @@ btn.addEventListener('click', () => {
 document.addEventListener('mouseover', e => {
     let target = e.target;
     if (target.matches(".col")){
-        target.classList.add("colorize");
+        if (target.getAttribute("style") == undefined){
+            target.style.backgroundColor = setRandomRGB(); 
+        }
     }
 })
+
+function setRandomRGB(){
+    const randomR = Math.floor(Math.random()*256);
+    const randomG = Math.floor(Math.random()*256);
+    const randomB = Math.floor(Math.random()*256);
+    return `rgb(${randomR}, ${randomG}, ${randomB})`;
+}
